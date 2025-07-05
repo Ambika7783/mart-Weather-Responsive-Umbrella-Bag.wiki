@@ -7,7 +7,6 @@ Well, here at our company, we come up with a clever answer to any and all issues
  The Smart Weather-Responsive Umbrella is a solution to the issue of handling wet umbrellas, which is a common problem in today's society, where convenience and practicality are intertwined. This forward-thinking device offers consumers a hassle-free experience during wet days by integrating technology and functions in a clear and smooth manner.
 
 A Smart Weather-Responsive Umbrella is one example of the extraordinary advances that have been made possible by the combination of technology with commonplace things in recent years. In order to revolutionize the method in which people shield themselves from unexpected rain showers, this cutting-edge umbrella combines rain sensor technology with a motorized mechanism. The most important components of this cutting-edge product will be discussed in this brief summary that we have prepared for you
-
-                          ![image](https://github.com/user-attachments/assets/25a154dc-c1f6-4730-9967-2357e3fe12b9)
-                                         Fig.1 Digital sketch of our project
+  ![image](https://github.com/user-attachments/assets/25a154dc-c1f6-4730-9967-2357e3fe12b9)
+  Fig.1 Digital sketch of our project
 
